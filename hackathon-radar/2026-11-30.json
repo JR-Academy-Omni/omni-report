@@ -1,0 +1,106 @@
+[
+  {
+    "type": "hackathon",
+    "title": "AI Engineer Sydney Hackathon (12/4–5)",
+    "organizer": "Web Directions / MLAI",
+    "prize": "入围者：12/7 AI Engineer Sydney 主舞台 pitch + 大会 Ticket（$795+）；无现金奖但曝光 800+ 澳洲 AI 人",
+    "deadline": "2026-12-05T23:59:00.000Z",
+    "url": "https://webdirections.org/ai-engineer/hack-day/",
+    "region": "AU",
+    "summary": "石头粉笔线下 Hackathon，12/4-5，免费，Solo 或组队，入围者 12/7 决赛舞台 pitch；JR 学员参赛最高质量本地曝光场"
+  },
+  {
+    "type": "hackathon",
+    "title": "Alloy × OpenAI Physical AI Hackathon Sydney",
+    "organizer": "Alloy / OpenAI",
+    "prize": "⚠️ 奖项 TBA",
+    "deadline": "2026-12-05T00:00:00.000Z",
+    "url": "https://luma.com/0q4dr875",
+    "region": "AU",
+    "summary": "悉尼线下，12/5，OpenAI 生态 Physical AI 主题，需申请审批；与 AI Engineer Hackathon 同日，可两场分开参加"
+  },
+  {
+    "type": "hackathon",
+    "title": "Atlassian Codegeist 2026",
+    "organizer": "Atlassian",
+    "prize": "$120,000 USD 总奖池；$1,500 bonus：Best MCP App / Best Rovo Agent / Best Teamwork Graph Integration / Best Marketplace Published App（共 24 个 bonus 奖项）",
+    "deadline": "2026-12-22T20:00:00.000Z",
+    "url": "https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506",
+    "region": "global",
+    "summary": "全球线上，Solo 可参加，12/22 截止；Atlassian Forge + Claude MCP 技术栈，JR 学员学完 MCP 章节可直接对应 Best MCP App $1,500 专项奖"
+  },
+  {
+    "type": "hackathon",
+    "title": "GenHacks Open Hackathon",
+    "organizer": "GenHacks 社区",
+    "prize": "⚠️ 奖项 TBA",
+    "deadline": "2026-12-26T22:00:00.000Z",
+    "url": "https://genhacks-open.devpost.com/",
+    "region": "global",
+    "summary": "全球线上，12/26 截止，AI / Agent / Dev Tools 主题，学生友好，无须有产品经验，重在探索"
+  },
+  {
+    "type": "accelerator",
+    "title": "Founder Institute Australia 2027（悉尼 Summer + 墨尔本 Spring）",
+    "organizer": "Founder Institute",
+    "prize": "早鸟报名费 $799 AUD（12/8 后 $999 AUD）；无股权要求；12/8 前报名豁免 $50 应用费",
+    "deadline": "2026-12-08T00:00:00.000Z",
+    "url": "https://fi.co/apply/Australia",
+    "region": "AU",
+    "summary": "悉尼 Summer 2027（2/15 开班）+ 墨尔本 Spring 2027（Final Deadline 2/2）；无股权要求；适合有创业想法的 JR 学员，早鸟 12/8 截止"
+  },
+  {
+    "type": "accelerator",
+    "title": "Antler Australia AUS17（Rolling 申请，March 2027 开营）",
+    "organizer": "Antler",
+    "prize": "AUD $260K 投资 / 12% equity，8 周 Residency",
+    "url": "https://www.antler.co/australia",
+    "region": "AU",
+    "summary": "悉尼/墨尔本/布里斯班，Rolling 申请无固定截止，March 2027 开营；适合准备认真做 AI 创业的 JR 学员，尽早申请竞争优势更大"
+  },
+  {
+    "type": "grant",
+    "title": "CSIRO Kick-Start",
+    "organizer": "CSIRO",
+    "prize": "$10,000–$50,000 AUD 配对资金",
+    "url": "https://www.csiro.au/en/work-with-us/funding-programs/sme/csiro-kick-start/",
+    "region": "AU",
+    "summary": "随时 Rolling EOI，配对最高 $50K，适合有 AI 研发项目的初创或个人创业者；发 kickstart@csiro.au 申请"
+  },
+  {
+    "type": "grant",
+    "title": "Google Cloud for Startups",
+    "organizer": "Google",
+    "prize": "Up to $200,000 USD 云计算 credits",
+    "url": "https://cloud.google.com/startup",
+    "region": "global",
+    "summary": "全球 Rolling，最高 $200K GCP credits；适合用 Google AI / Gemini API 的 JR 创业学员"
+  },
+  {
+    "type": "grant",
+    "title": "AWS Activate Founders",
+    "organizer": "Amazon Web Services",
+    "prize": "Up to $25,000 USD AWS credits",
+    "url": "https://aws.amazon.com/activate/",
+    "region": "global",
+    "summary": "全球 Rolling，最高 $25K AWS credits；适合用 Bedrock / SageMaker 的 AI 创业项目"
+  },
+  {
+    "type": "grant",
+    "title": "Microsoft Founders Hub",
+    "organizer": "Microsoft",
+    "prize": "Up to $150,000 USD Azure credits",
+    "url": "https://foundershub.startups.microsoft.com/",
+    "region": "global",
+    "summary": "全球 Rolling，最高 $150K Azure credits；适合用 Azure OpenAI / Copilot Studio 的创业项目"
+  },
+  {
+    "type": "grant",
+    "title": "Anthropic for Startups",
+    "organizer": "Anthropic",
+    "prize": "API credits（额度 rolling，以官网为准）",
+    "url": "https://www.anthropic.com/startups",
+    "region": "global",
+    "summary": "全球 Rolling API credits；适合用 Claude API / MCP 的 AI 应用创业项目；JR 学员学完 Claude API 课后可直接申请"
+  }
+]
