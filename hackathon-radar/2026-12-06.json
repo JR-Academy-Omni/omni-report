@@ -1,0 +1,141 @@
+[
+  {
+    "type": "accelerator",
+    "title": "Founder Institute Australia Summer 2027 — Sydney",
+    "organizer": "Founder Institute",
+    "prize": "No equity; course fee AUD $799 early bird (→ $999 after Dec 8)",
+    "deadline": "2026-12-08T07:00:00.000Z",
+    "url": "https://fi.co/apply/15091",
+    "region": "AU",
+    "summary": "No-equity pre-seed accelerator; 10-week hybrid program starting Feb 14 2027. Early bird $799 AUD closes Dec 8 — $200 cheaper than after."
+  },
+  {
+    "type": "accelerator",
+    "title": "Founder Institute Australia Spring 2027 — Melbourne",
+    "organizer": "Founder Institute",
+    "prize": "No equity; course fee AUD $799 early bird (→ $999 after Dec 8)",
+    "deadline": "2026-12-08T07:00:00.000Z",
+    "url": "https://fi.co/core/15190",
+    "region": "AU",
+    "summary": "No-equity pre-seed accelerator Melbourne cohort; starts Feb 2 2027. Same early bird pricing and Dec 8 deadline as Sydney."
+  },
+  {
+    "type": "accelerator",
+    "title": "Antler Australia AUS17",
+    "organizer": "Antler",
+    "prize": "AUD $260K investment / 12% equity; 8-week Residency",
+    "url": "https://www.antler.co/australia",
+    "region": "AU",
+    "summary": "Inception-stage VC that co-founds startups; March 15 2027 cohort opening in Sydney/Melbourne/Brisbane. Rolling applications, no fixed deadline — apply early."
+  },
+  {
+    "type": "accelerator",
+    "title": "Startmate Accelerator — Winter '27",
+    "organizer": "Startmate",
+    "prize": "$120K / post-money $1.5M cap",
+    "url": "https://startmate.com/accelerator",
+    "region": "AU",
+    "summary": "Top Australian accelerator; Summer '27 closed Nov 8. Winter '27 expected to open around May 2027 — register interest now."
+  },
+  {
+    "type": "hackathon",
+    "title": "Apart Research Agent Attribution Hackathon — Melbourne",
+    "organizer": "Apart Research / White Circle / Redberry Labs / Adaption",
+    "prize": "$8,000 USD",
+    "deadline": "2026-12-14T11:59:00.000Z",
+    "url": "https://luma.com/mv1d5wcn",
+    "region": "AU",
+    "summary": "Build Agent Attribution classifiers or evasion setups; Melbourne in-person at Carlton Dec 12 (11am–6pm), global online sprint Dec 11–13. AI safety/security background helpful."
+  },
+  {
+    "type": "hackathon",
+    "title": "QNX Global Hackathon 2026",
+    "organizer": "QNX / BlackBerry",
+    "prize": "$50,000 USD total; Grand Prize $10,000 USD",
+    "deadline": "2026-12-15T19:00:00.000Z",
+    "url": "https://qnx.devpost.com",
+    "region": "global",
+    "summary": "Build on QNX 8.0 for mission-critical / embedded / Physical AI systems. Online only. Need QNX development experience, open-source code required."
+  },
+  {
+    "type": "hackathon",
+    "title": "Atlassian Codegeist 2026",
+    "organizer": "Atlassian",
+    "prize": "$120,000 USD total pool; $1,500 bonus for Best MCP App, Best Rovo Agent (24 bonus categories)",
+    "deadline": "2026-12-22T20:00:00.000Z",
+    "url": "https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506",
+    "region": "global",
+    "summary": "Build apps on Atlassian Forge + Claude MCP or Rovo Agents. JR students who finished the MCP chapter can directly target the $1,500 Best MCP App bonus."
+  },
+  {
+    "type": "hackathon",
+    "title": "GenHacks",
+    "organizer": "Community / Devpost",
+    "deadline": "2026-12-26T22:00:00.000Z",
+    "url": "https://genhacks-open.devpost.com",
+    "region": "global",
+    "summary": "Beginner/student-friendly AI hackathon with AI, Agent, and Dev Tools tracks. No prize amount confirmed yet; good for first-time hackathon participants."
+  },
+  {
+    "type": "accelerator",
+    "title": "Y Combinator W27",
+    "organizer": "Y Combinator",
+    "prize": "$500K standard deal (SAFE, 7% equity)",
+    "url": "https://ycombinator.com/apply",
+    "region": "US",
+    "summary": "World's top accelerator; on-time deadline Nov 2 passed but late applications still accepted with no guarantee of review. On-time applicants receive decisions around Dec 11."
+  },
+  {
+    "type": "grant",
+    "title": "CSIRO Kick-Start",
+    "organizer": "CSIRO",
+    "prize": "$10K–$50K matched funding",
+    "url": "https://www.csiro.au/en/work-with-us/funding-programs/sme/csiro-kick-start/",
+    "region": "AU",
+    "summary": "Rolling matched co-investment grant for Australian SMEs to collaborate with CSIRO researchers. Email kickstart@csiro.au to start an EOI."
+  },
+  {
+    "type": "grant",
+    "title": "AI Adopt Programme (AI Adopt Centres)",
+    "organizer": "Australian Government / DCCEEW",
+    "url": "https://business.gov.au/grants-and-programs/artificial-intelligence-ai-adopt-program",
+    "region": "AU",
+    "summary": "Free AI readiness assessment and advisory service for Australian SMEs via AI Adopt Centres. Rolling access, no deadline."
+  },
+  {
+    "type": "grant",
+    "title": "Google Cloud for Startups",
+    "organizer": "Google Cloud",
+    "prize": "Up to $200,000 Google Cloud credits",
+    "url": "https://cloud.google.com/startup",
+    "region": "global",
+    "summary": "Up to $200K in cloud credits plus technical support for early-stage startups. Rolling applications worldwide."
+  },
+  {
+    "type": "grant",
+    "title": "AWS Activate Founders",
+    "organizer": "Amazon Web Services",
+    "prize": "Up to $25,000 AWS credits",
+    "url": "https://aws.amazon.com/activate/",
+    "region": "global",
+    "summary": "Up to $25K in AWS credits plus technical training for early-stage startups. Rolling applications."
+  },
+  {
+    "type": "grant",
+    "title": "Microsoft for Startups Founders Hub",
+    "organizer": "Microsoft",
+    "prize": "Up to $150,000 Azure credits",
+    "url": "https://foundershub.startups.microsoft.com/",
+    "region": "global",
+    "summary": "Up to $150K in Azure credits plus GitHub and other Microsoft tools for startups. Rolling applications."
+  },
+  {
+    "type": "grant",
+    "title": "Anthropic for Startups",
+    "organizer": "Anthropic",
+    "prize": "API credits (amount varies by stage)",
+    "url": "https://www.anthropic.com/startups",
+    "region": "global",
+    "summary": "API credits and early access to Claude models for AI startups building with the Anthropic API. Rolling applications."
+  }
+]
