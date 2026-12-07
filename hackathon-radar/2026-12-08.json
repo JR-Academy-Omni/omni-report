@@ -1,0 +1,144 @@
+[
+  {
+    "type": "accelerator",
+    "title": "Founder Institute Australia — 悉尼 Summer 2027",
+    "organizer": "Founder Institute",
+    "prize": "无股权；早鸟 $799 AUD（今天截止），标准 $999 AUD",
+    "deadline": "2026-12-08T07:00:00.000Z",
+    "url": "https://fi.co/apply/15091",
+    "region": "AU",
+    "summary": "悉尼 Summer 2027 预加速项目，2027-02-14 开班；不要股权，适合有创业想法的 JR 学员，无需已有产品"
+  },
+  {
+    "type": "accelerator",
+    "title": "Founder Institute Australia — 墨尔本 Spring 2027",
+    "organizer": "Founder Institute",
+    "prize": "无股权；早鸟 $799 AUD（今天截止），标准 $999 AUD",
+    "deadline": "2026-12-08T07:00:00.000Z",
+    "url": "https://fi.co/core/15190",
+    "region": "AU",
+    "summary": "墨尔本 Spring 2027 预加速项目，2027-02-02 至 2027-05-07；不要股权，适合有创业想法的 JR 学员"
+  },
+  {
+    "type": "accelerator",
+    "title": "Antler Australia AUS17 — Rolling Applications",
+    "organizer": "Antler",
+    "prize": "AUD $260,000 / 12% equity；8 周 Residency",
+    "url": "https://www.antler.co/australia",
+    "region": "AU",
+    "summary": "悉尼/墨尔本/布里斯班 8 周驻场孵化，AUD $260K 换 12% 股权；AUS17 预计 Feb/Mar 2027 开营，Rolling 申请中，越早申请越好"
+  },
+  {
+    "type": "grant",
+    "title": "NSW MVP Ventures 2026-27 Round 1",
+    "organizer": "NSW Government",
+    "prize": "$20,000–$75,000 AUD",
+    "deadline": "2027-01-20T03:00:00.000Z",
+    "url": "https://www.nsw.gov.au/business-and-economy/innovation/grants-and-programs/mvp-ventures-program",
+    "region": "AU",
+    "summary": "NSW 政府创新创业 Grant，帮助初创企业开发/测试/商业化新产品；$20K–$75K，2027-01-20 截止，12/17 信息 Webinar"
+  },
+  {
+    "type": "grant",
+    "title": "CSIRO Kick-Start",
+    "organizer": "CSIRO",
+    "prize": "$10,000–$50,000 AUD 配对资金",
+    "url": "https://www.csiro.au/en/work-with-us/funding-programs/sme/csiro-kick-start/",
+    "region": "AU",
+    "summary": "CSIRO 配套资金，$10K–$50K，随时滚动申请，适合有技术研发的初创企业，EOI 发 kickstart@csiro.au"
+  },
+  {
+    "type": "hackathon",
+    "title": "Apart Research Agent Attribution Hackathon — Melbourne + Global",
+    "organizer": "Apart Research / White Circle / Redberry Labs / Adaption",
+    "prize": "$8,000 USD + Apart Fellowship fast-track 通道",
+    "deadline": "2026-12-14T11:59:00.000Z",
+    "url": "https://luma.com/mv1d5wcn",
+    "region": "AU",
+    "summary": "AI 安全方向 Hackathon，构建 Agent Attribution 分类器或 Evasion 测试；Melbourne Carlton 线下 12/12 + 全球线上 12/11-13；$8K + Fellow 通道"
+  },
+  {
+    "type": "hackathon",
+    "title": "QNX Global Hackathon",
+    "organizer": "QNX / BlackBerry",
+    "prize": "$50,000 USD total（Grand Prize $10,000）",
+    "deadline": "2026-12-15T19:00:00.000Z",
+    "url": "https://qnx.devpost.com",
+    "region": "global",
+    "summary": "嵌入式 AI / OS 方向，需 QNX 8.0 开发经验；$50K 总奖，12/15 2pm ET 截止，纯线上"
+  },
+  {
+    "type": "hackathon",
+    "title": "Atlassian Codegeist 2026",
+    "organizer": "Atlassian",
+    "prize": "$120,000 USD 总奖池；Best MCP App × 6 名 $1,500 bonus each；Best Rovo Agent、Best Teamwork Graph Integration 各 $1,500 bonus",
+    "deadline": "2026-12-22T20:00:00.000Z",
+    "url": "https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506",
+    "region": "global",
+    "summary": "Atlassian Forge Hackathon，$120K 总奖池；JR 学员学完 Claude MCP 课直接对应 Best MCP App 类别（$1,500 × 6 名），前 300 名提交送 Swag Pack"
+  },
+  {
+    "type": "hackathon",
+    "title": "GenHacks Open",
+    "organizer": "社区 / Devpost",
+    "prize": "⚠️ 奖项 TBA",
+    "deadline": "2026-12-26T22:00:00.000Z",
+    "url": "https://genhacks-open.devpost.com/",
+    "region": "global",
+    "summary": "学生友好型 AI Hackathon，AI / Agent / Dev Tools 方向，纯线上，12/26 17:00 ET 截止"
+  },
+  {
+    "type": "hackathon",
+    "title": "DeveloperWeek 2027 Hackathon",
+    "organizer": "DeveloperWeek / Devpost",
+    "prize": "$12,500+ USD（2027 奖项 TBA，Coming Soon）",
+    "url": "https://www.developerweek.com/NYC/hackathon/",
+    "region": "US",
+    "summary": "综合型开发者大赛，历年含 AI 分类奖；2027-01-25 开放注册，2027-02-11 截止，线上 + 线下 Santa Clara"
+  },
+  {
+    "type": "accelerator",
+    "title": "Y Combinator W27 — Late Applications Open",
+    "organizer": "Y Combinator",
+    "prize": "$500,000 USD investment；San Francisco Jan-Mar 2027",
+    "url": "https://ycombinator.com/apply",
+    "region": "US",
+    "summary": "YC W27 Late 申请当前仍开放（On-time 结果约 12/11 出）；批次 Jan-Mar 2027 SF；适合有产品的技术型创始团队"
+  },
+  {
+    "type": "grant",
+    "title": "Google Cloud for Startups",
+    "organizer": "Google Cloud",
+    "prize": "Up to $200,000 USD in cloud credits",
+    "url": "https://cloud.google.com/startup",
+    "region": "global",
+    "summary": "全球滚动申请，最高 $200K GCP credits，适合有 Google Cloud 技术栈的 AI 创业团队"
+  },
+  {
+    "type": "grant",
+    "title": "AWS Activate Founders",
+    "organizer": "AWS",
+    "prize": "Up to $25,000 USD in AWS credits",
+    "url": "https://aws.amazon.com/activate/",
+    "region": "global",
+    "summary": "AWS 官方创业者计划，最高 $25K credits，全球随时滚动申请"
+  },
+  {
+    "type": "grant",
+    "title": "Microsoft Founders Hub",
+    "organizer": "Microsoft",
+    "prize": "Up to $150,000 USD in Azure credits",
+    "url": "https://foundershub.startups.microsoft.com",
+    "region": "global",
+    "summary": "Microsoft 创业者计划，最高 $150K Azure credits，全球随时滚动申请"
+  },
+  {
+    "type": "grant",
+    "title": "Anthropic for Startups",
+    "organizer": "Anthropic",
+    "prize": "API credits（金额依申请情况定）",
+    "url": "https://www.anthropic.com/startups",
+    "region": "global",
+    "summary": "Anthropic 创业者 API credits 计划，全球随时滚动申请，适合用 Claude API 构建产品的创业团队"
+  }
+]
