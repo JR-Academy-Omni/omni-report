@@ -1,0 +1,123 @@
+[
+  {
+    "type": "hackathon",
+    "title": "Apart Research Agent Attribution Hackathon",
+    "organizer": "Apart Research / White Circle / Redberry Labs / Adaption",
+    "prize": "$8,000 USD + Apart Fellowship 通道",
+    "deadline": "2026-12-14T11:59:00.000Z",
+    "url": "https://luma.com/mv1d5wcn",
+    "region": "AU",
+    "summary": "Agent Attribution 分类器（判断哪个控制器在驱动 Agent）或 Evasion 对抗测试。Melbourne 线下 12/12，全球线上至 12/13 AoE。AI 安全方向入门门槛最低的 Sprint 之一。"
+  },
+  {
+    "type": "hackathon",
+    "title": "QNX Global Hackathon 2026",
+    "organizer": "QNX / BlackBerry",
+    "prize": "$50,000 USD 总奖池，Grand Prize $10,000",
+    "deadline": "2026-12-15T19:00:00.000Z",
+    "url": "https://qnx.devpost.com",
+    "region": "global",
+    "summary": "物理 AI / 嵌入式 OS / Mission-Critical Systems 方向，需 QNX 8.0 + YouTube demo。Winners 2027-02 公布。适合有嵌入式开发经验的工程师。"
+  },
+  {
+    "type": "hackathon",
+    "title": "Atlassian Codegeist 2026",
+    "organizer": "Atlassian",
+    "prize": "$120,000 USD 总奖池；Best MCP App / Rovo Agent / Teamwork Graph Integration / Marketplace App 各 $1,500 bonus",
+    "deadline": "2026-12-22T20:00:00.000Z",
+    "url": "https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506",
+    "region": "global",
+    "summary": "Forge + Claude MCP 方向，Solo 可参加，前 300 名提交送 Developer Swag Pack。最适合熟悉 Atlassian 生态 + AI Agent 的工程师。"
+  },
+  {
+    "type": "hackathon",
+    "title": "GenHacks Open",
+    "organizer": "社区 / Devpost",
+    "prize": "⚠️ 奖项 TBA",
+    "deadline": "2026-12-26T22:00:00.000Z",
+    "url": "https://genhacks-open.devpost.com/",
+    "region": "global",
+    "summary": "AI / Agent / Dev Tools 方向，纯线上，学生友好。适合刚入门者练手。"
+  },
+  {
+    "type": "hackathon",
+    "title": "Cosmo Hacks 2026",
+    "organizer": "Cosmo Hacks / Devpost",
+    "prize": "$147,105 USD 现金奖池",
+    "url": "https://cosmohacks.devpost.com/",
+    "region": "global",
+    "summary": "Tech for Student / Community Life 主题，AI 应用方向，新手友好，12/19 开始，1/18 截止，全球线上。适合学生学员和初级工程师。"
+  },
+  {
+    "type": "hackathon",
+    "title": "Open Agentic Web Challenge",
+    "organizer": "Cognizant / Devpost",
+    "prize": "$10,000 USD",
+    "url": "https://devpost.com/hackathons",
+    "region": "global",
+    "summary": "AI Agent / Web 应用开发方向，2027-01-11 截止，纯线上，Solo 可参加。"
+  },
+  {
+    "type": "prize",
+    "title": "Twilio Voice AI Hackathon",
+    "organizer": "Twilio / Devpost",
+    "prize": "$30,000 USD 奖池",
+    "url": "https://devpost.com/hackathons",
+    "region": "global",
+    "summary": "AI 语音助手 / 客服自动化 / 对话 AI 工程师方向，2027-01-25 截止，纯线上，适合做过 Twilio API 或语音 LLM 应用的学员。"
+  },
+  {
+    "type": "hackathon",
+    "title": "DeveloperWeek 2027 Hackathon",
+    "organizer": "DeveloperWeek / Devpost",
+    "prize": "$12,500+ USD（奖项 TBA）",
+    "url": "https://developerweek-2027-hackathon.devpost.com/",
+    "region": "global",
+    "summary": "全国最大 challenge-driven Hackathon，在线 + 线下 Santa Clara 2027-02-09/11，1/25 开放注册，2/11 截止。AI 应用 / API 集成方向。"
+  },
+  {
+    "type": "grant",
+    "title": "NSW MVP Ventures 2026-27 Round 1",
+    "organizer": "NSW Government",
+    "prize": "$20,000–$75,000 AUD，零股权",
+    "url": "https://www.nsw.gov.au/mvp",
+    "region": "AU",
+    "summary": "帮助 NSW 初创企业开发、测试和商业化新产品。AI 产品可申请。12/17 12pm 信息 Webinar，1/20/2027 2pm 截止。适合有 MVP 阶段 AI 产品的学员。"
+  },
+  {
+    "type": "accelerator",
+    "title": "Antler Australia AUS17",
+    "organizer": "Antler",
+    "prize": "AUD $260,000 / 12% equity，8 周 Residency",
+    "url": "https://www.antler.co/australia",
+    "region": "AU",
+    "summary": "悉尼/墨尔本/布里斯班，2027-02-08 开营，Rolling 申请中（越早越好）。录取率约 3-4%，适合有创业意向的技术背景学员。"
+  },
+  {
+    "type": "accelerator",
+    "title": "Founder Institute Sydney Summer 2027",
+    "organizer": "Founder Institute",
+    "prize": "无股权要求；申请费 $999 AUD + $50",
+    "url": "https://fi.co/apply/15091",
+    "region": "AU",
+    "summary": "Sydney Summer 2027-02-14 开班，Melbourne Spring 2027-02-02，零股权，适合有创业意向但还在初期阶段的学员。"
+  },
+  {
+    "type": "accelerator",
+    "title": "Skalata Ventures Seed Program",
+    "organizer": "Skalata Ventures",
+    "prize": "up to AUD $200,000，零股权",
+    "url": "https://skalata.vc/",
+    "region": "AU",
+    "summary": "随时滚动 EOI，零股权，澳洲早期 AI/Tech 创业团队，适合有产品原型的学员团队。"
+  },
+  {
+    "type": "grant",
+    "title": "CSIRO Kick-Start",
+    "organizer": "CSIRO",
+    "prize": "$10,000–$50,000 AUD，配对资金",
+    "url": "https://www.csiro.au/en/work-with-us/funding-programs/sme/csiro-kick-start/",
+    "region": "AU",
+    "summary": "随时滚动，EOI 发 kickstart@csiro.au，AI 技术研发项目适用，配对企业自有资金，适合有技术研发项目的初创团队。"
+  }
+]
