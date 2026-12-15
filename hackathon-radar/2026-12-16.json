@@ -1,0 +1,137 @@
+[
+  {
+    "type": "hackathon",
+    "title": "UGREEN AI NAS Hackathon 2026",
+    "organizer": "UGREEN / Devpost",
+    "prize": "$46,000 USD 奖池",
+    "deadline": "2026-12-16",
+    "url": "https://devpost.com/hackathons",
+    "region": "global",
+    "summary": "AI 应用 + NAS 存储场景，今天截止，适合 AI 应用开发者和存储 AI 场景工程师"
+  },
+  {
+    "type": "hackathon",
+    "title": "Atlassian Codegeist 2026",
+    "organizer": "Atlassian",
+    "prize": "$120,000 USD 总奖池；Best MCP App / Best Rovo Agent 各 $1,500 bonus",
+    "deadline": "2026-12-22T20:00:00.000Z",
+    "url": "https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506",
+    "region": "global",
+    "summary": "必须用 Atlassian Forge，适合熟悉 Claude MCP + Forge 的 AI 工程师，12/22 12pm PT 截止"
+  },
+  {
+    "type": "hackathon",
+    "title": "ForgeHacks December 2026",
+    "organizer": "社区 / Devpost",
+    "prize": "$29,961+ USD + 额外奖品",
+    "deadline": "2026-12-27",
+    "url": "https://forgehacks-december-2026.devpost.com/",
+    "region": "global",
+    "summary": "学生友好，12/20 开始参赛，主题为用 AI 解决真实问题，适合刚入门者"
+  },
+  {
+    "type": "hackathon",
+    "title": "AI Agents for Founders Challenge HETIC 2026",
+    "organizer": "HETIC / Devpost",
+    "prize": "€1,000（Grand Prize €600）",
+    "deadline": "2026-12-18",
+    "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+    "region": "global",
+    "summary": "用 AI Agent 解决创始人效率问题，12/18 截止，适合 AI Agent 开发者"
+  },
+  {
+    "type": "hackathon",
+    "title": "GenHacks",
+    "organizer": "社区 / Devpost",
+    "prize": "⚠️ 奖项 TBA",
+    "deadline": "2026-12-26",
+    "url": "https://genhacks-open.devpost.com/",
+    "region": "global",
+    "summary": "AI / Agent / Dev Tools 方向，学生友好，12/26 17:00 ET 截止"
+  },
+  {
+    "type": "hackathon",
+    "title": "Cosmo Hacks 2026",
+    "organizer": "Cosmo Hacks / Devpost",
+    "prize": "$147,105 USD 现金奖池",
+    "deadline": "2027-01-18",
+    "url": "https://cosmohacks.devpost.com/",
+    "region": "global",
+    "summary": "学生 / 初级工程师友好，主题围绕学生生活和社区科技，$147K 现金奖池"
+  },
+  {
+    "type": "hackathon",
+    "title": "Twilio Voice AI Hackathon",
+    "organizer": "Twilio / Devpost",
+    "prize": "$30,000 USD 奖池",
+    "deadline": "2027-01-25",
+    "url": "https://twilio.devpost.com",
+    "region": "global",
+    "summary": "Voice AI Agent（ConversationRelay），适合语音助手和对话 AI 工程师，1/25 截止"
+  },
+  {
+    "type": "hackathon",
+    "title": "DeveloperWeek 2027 Hackathon",
+    "organizer": "DeveloperWeek / Devpost",
+    "prize": "$12,500+ USD（2027 奖项 TBA）",
+    "deadline": "2027-02-11",
+    "url": "https://developerweek-2027-hackathon.devpost.com/",
+    "region": "US",
+    "summary": "线上 + 线下 Santa Clara（2/9-11），AI 应用 / API 集成方向，2/11 截止"
+  },
+  {
+    "type": "grant",
+    "title": "NSW MVP Ventures 2026-27 Round 1",
+    "organizer": "NSW Government / Investment NSW",
+    "prize": "$20,000–$75,000 AUD Grant",
+    "deadline": "2027-01-20T03:00:00.000Z",
+    "url": "https://www.nsw.gov.au/mvp",
+    "region": "AU",
+    "summary": "帮助 NSW 初创企业开发/测试/商业化新产品服务，12/17 12pm Webinar，2027-01-20 2pm AEDT 截止"
+  },
+  {
+    "type": "accelerator",
+    "title": "Antler Australia AUS17",
+    "organizer": "Antler",
+    "prize": "AUD $260K 投资 / 12% equity，8 周 Residency",
+    "url": "https://antler.co/apply",
+    "region": "AU",
+    "summary": "Rolling 申请，Feb 8, 2027 开营（悉尼/墨尔本/布里斯班），录取率 3-4%，尽早申请"
+  },
+  {
+    "type": "accelerator",
+    "title": "Founder Institute Australia — Sydney Summer 2027",
+    "organizer": "Founder Institute",
+    "prize": "$999 AUD 参与费（无股权）",
+    "deadline": "2027-02-14",
+    "url": "https://fi.co/apply/15091",
+    "region": "AU",
+    "summary": "悉尼 Summer 2027（2/14 开班），无股权要求，适合早期创业者，仍可申请"
+  },
+  {
+    "type": "grant",
+    "title": "CSIRO Kick-Start",
+    "organizer": "CSIRO",
+    "prize": "$10,000–$50,000 AUD 配对资金",
+    "url": "https://www.csiro.au/en/work-with-us/funding-programs/sme/csiro-kick-start/",
+    "region": "AU",
+    "summary": "Rolling，配对初创企业 R&D 合作资金，EOI 发 kickstart@csiro.au"
+  },
+  {
+    "type": "grant",
+    "title": "AI Adopt Centres（澳洲 AI 应用计划）",
+    "organizer": "Australian Government / DCCEEW",
+    "url": "https://business.gov.au/grants-and-programs/artificial-intelligence-ai-adopt-program",
+    "region": "AU",
+    "summary": "SME 可申请免费 AI 就绪评估，Rolling，适合已在运营的中小企业"
+  },
+  {
+    "type": "accelerator",
+    "title": "OpenAI for Australia 创业支持计划",
+    "organizer": "OpenAI / Blackbird / Square Peg / AirTree",
+    "prize": "$15,000 USD API credits + 技术指导",
+    "url": "https://openai.com/global-affairs/openai-for-australia",
+    "region": "AU",
+    "summary": "⚠️ 申请方式待确认，今天在官网查看最新状态；$15K API credits + OpenAI 技术指导"
+  }
+]
