@@ -1,0 +1,137 @@
+[
+  {
+    "type": "hackathon",
+    "title": "AI Agents for Founders Challenge HETIC",
+    "organizer": "HETIC / Devpost",
+    "prize": "€1,000 (Grand Prize €600)",
+    "deadline": "2026-12-18T23:59:00.000Z",
+    "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+    "region": "global",
+    "summary": "线上 AI Agent hackathon，主题：用 AI Agent 解决创始人效率问题，solo 可参加，今天截止"
+  },
+  {
+    "type": "hackathon",
+    "title": "Atlassian Codegeist 2026",
+    "organizer": "Atlassian",
+    "prize": "$120,000 USD 总奖池；Best MCP App / Best Rovo Agent / Best Teamwork Graph 各 $1,500 bonus",
+    "deadline": "2026-12-22T20:00:00.000Z",
+    "url": "https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506",
+    "region": "global",
+    "summary": "必须用 Atlassian Forge 构建，适合熟悉 Claude MCP 的 AI 工程师，12/22 截止，判决期到 2/15/2027"
+  },
+  {
+    "type": "hackathon",
+    "title": "Cosmo Hacks 2026",
+    "organizer": "Cosmo Hacks / Devpost",
+    "prize": "⚠️ 奖项 TBA（官网核实）",
+    "deadline": "2027-01-18T23:59:00.000Z",
+    "url": "https://cosmohacks.devpost.com/",
+    "region": "global",
+    "summary": "高中生（13-18 岁）友好，今天 12/18 黑客期开始，主题：Tech for Student & Community Life，提交截至 1/18/2027"
+  },
+  {
+    "type": "hackathon",
+    "title": "ForgeHacks December 2026",
+    "organizer": "社区 / Devpost",
+    "prize": "$29,961+ USD + 额外奖品",
+    "deadline": "2026-12-27T23:59:00.000Z",
+    "url": "https://forgehacks-december-2026.devpost.com/",
+    "region": "global",
+    "summary": "12/20 开始参赛，12/27 截止，主题：用 AI 解决真实问题，学生友好，solo 可参加"
+  },
+  {
+    "type": "hackathon",
+    "title": "GenHacks",
+    "organizer": "社区 / Devpost",
+    "url": "https://genhacks-open.devpost.com/",
+    "region": "global",
+    "summary": "12/26 17:00 ET 截止，AI / Agent / Dev Tools 方向，学生友好，solo 可参加，奖项 TBA"
+  },
+  {
+    "type": "hackathon",
+    "title": "Twilio Voice AI Hackathon",
+    "organizer": "Twilio / Devpost",
+    "prize": "$30,000 USD 奖池",
+    "deadline": "2027-01-25T23:59:00.000Z",
+    "url": "https://twilio.devpost.com",
+    "region": "global",
+    "summary": "Voice AI Agent（ConversationRelay）方向，适合 AI 语音助手 / 对话 AI 工程师，solo 可参加"
+  },
+  {
+    "type": "hackathon",
+    "title": "Build with AI: PICO Space Program",
+    "organizer": "Devpost",
+    "prize": "$51,000 USD 现金 + AI credits",
+    "deadline": "2027-02-01T23:59:00.000Z",
+    "url": "https://devpost.com/hackathons",
+    "region": "global",
+    "summary": "线上 AI 应用方向，18+，solo 可参加，2/1 截止"
+  },
+  {
+    "type": "hackathon",
+    "title": "DeveloperWeek 2027 Hackathon",
+    "organizer": "DeveloperWeek / Devpost",
+    "prize": "$12,500+ USD",
+    "deadline": "2027-02-11T23:59:00.000Z",
+    "url": "https://developerweek-2027-hackathon.devpost.com/",
+    "region": "US",
+    "summary": "线上 + 线下 Santa Clara 2/09-11，AI 应用 / API 集成方向，solo 可参加"
+  },
+  {
+    "type": "accelerator",
+    "title": "Antler Australia AUS17",
+    "organizer": "Antler",
+    "prize": "AUD $260K / 12% equity，8 周 Residency",
+    "url": "https://antler.co/apply",
+    "region": "AU",
+    "summary": "Rolling 申请，2027-02-08 开营（悉尼/墨尔本/布里斯班），录取率约 3-4%，尽早提交"
+  },
+  {
+    "type": "accelerator",
+    "title": "Founder Institute Australia — Sydney Summer 2027",
+    "organizer": "Founder Institute",
+    "prize": "$999 AUD 参与费，无股权要求",
+    "deadline": "2027-02-14T00:00:00.000Z",
+    "url": "https://fi.co/apply/15091",
+    "region": "AU",
+    "summary": "Sydney 2/14 开班，无股权，适合早期创始人，仍可申请"
+  },
+  {
+    "type": "accelerator",
+    "title": "Founder Institute Australia — Melbourne Spring 2027",
+    "organizer": "Founder Institute",
+    "prize": "$999 AUD 参与费，无股权要求",
+    "deadline": "2027-02-02T00:00:00.000Z",
+    "url": "https://fi.co/core/15190",
+    "region": "AU",
+    "summary": "Melbourne 2/02 开班，无股权，适合早期创始人，仍可申请"
+  },
+  {
+    "type": "grant",
+    "title": "NSW MVP Ventures 2026-27 Round 1",
+    "organizer": "NSW Government",
+    "prize": "$20,000–$75,000 AUD",
+    "deadline": "2027-01-20T03:00:00.000Z",
+    "url": "https://www.nsw.gov.au/mvp",
+    "region": "AU",
+    "summary": "NSW 初创企业开发/测试/商业化新产品服务，2026-27 新 Guidelines 已更新，截止 2027-01-20 2pm AEDT"
+  },
+  {
+    "type": "grant",
+    "title": "CSIRO Kick-Start",
+    "organizer": "CSIRO",
+    "prize": "$10,000–$50,000 AUD 配对资金",
+    "url": "https://www.csiro.au/en/work-with-us/funding-programs/sme/csiro-kick-start/",
+    "region": "AU",
+    "summary": "Rolling 申请，与 CSIRO 研究人员合作，配对资金，EOI 发 kickstart@csiro.au"
+  },
+  {
+    "type": "accelerator",
+    "title": "Skalata Ventures",
+    "organizer": "Skalata Ventures",
+    "prize": "up to AUD $200K，零股权",
+    "url": "https://skalata.vc/",
+    "region": "AU",
+    "summary": "随时滚动 EOI，种子阶段澳洲初创，零股权资金支持"
+  }
+]
