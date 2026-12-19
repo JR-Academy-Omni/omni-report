@@ -1,0 +1,8 @@
+[
+ {"type":"hackathon","title":"Atlassian Codegeist 2026","organizer":"Atlassian","prize":"$120,000 USD 总奖池","deadline":"2026-12-22T20:00:00.000Z","url":"https://community.developer.atlassian.com/t/heads-up-developers-codegeist-2026-is-officially-open/103506","region":"global","summary":"必须用 Atlassian Forge 构建，适合熟悉 MCP 的 AI 工程师，12/22 截止"},
+ {"type":"hackathon","title":"ForgeHacks December 2026","organizer":"Devpost","prize":"$29,961+ USD","deadline":"2026-12-27T23:59:00.000Z","url":"https://forgehacks-december-2026.devpost.com/","region":"global","summary":"线上 AI 黑客松，学生友好，适合新手练手"},
+ {"type":"hackathon","title":"Twilio Voice AI Hackathon","organizer":"Twilio / Devpost","prize":"$30,000 USD","deadline":"2027-01-25T23:59:00.000Z","url":"https://twilio.devpost.com","region":"global","summary":"做语音 AI Agent，适合对话 AI 方向工程师"},
+ {"type":"grant","title":"NSW MVP Ventures 2026-27 Round 1","organizer":"NSW Government","prize":"配对资助（matched grant funding），金额以官网为准","deadline":"2027-01-20T03:00:00.000Z","url":"https://www.nsw.gov.au/mvp","region":"AU","summary":"NSW 初创开发、测试、商业化新产品的配对资助，1/20 下午 2 点（AEDT）截止"},
+ {"type":"accelerator","title":"Antler Australia 2027-02-08 cohort","organizer":"Antler","prize":"早期投资（条款以官网为准）","url":"https://www.antler.co/cohort-start-dates","region":"AU","summary":"Brisbane/Melbourne/Sydney 三城 2027-02-08 开营，无固定截止，建议尽早申请"},
+ {"type":"accelerator","title":"Startmate Accelerator Winter '27","organizer":"Startmate","prize":"$120,000 AUD，无前置融资为 8% 股权","url":"https://www.startmate.com/accelerator","region":"AU","summary":"申请日期未公布，可在官网登记通知；适合有早期团队的澳新创业者"}
+]
