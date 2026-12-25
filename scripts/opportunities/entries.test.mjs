@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { checkEntries, problemsOf, requestBody, summaryOf, wordCount } from './entries.mjs';
+import { requestBody, reviewEntry, summaryOf, urlKey, wordCount } from './entries.mjs';
 
 const now = new Date('2026-12-25T00:00:00Z');
 const long = '主办方在活动页写明的具体内容'.repeat(8);
@@ -23,59 +23,58 @@ const good = () => ({
     fit: long
   }
 });
-const has = (entry, pattern) => assert.match(problemsOf(entry, now).join('\n'), pattern);
+const review = (entry, live) => reviewEntry(entry, { now, live });
+const blocked = (entry, pattern, live) => assert.match(review(entry, live).blocked.join('\n'), pattern);
 
-test('合格条目：八段都进详情', () => {
-  assert.deepEqual(problemsOf(good(), now), []);
-  const body = requestBody(good(), '2026-12-26');
-  assert.match(body.summary, /^这是什么\n/);
-  assert.match(body.summary, /怎么参加\n1\. 注册账号\n2\. 提交作品/);
+test('写全的条目：直接发布，没有要补的', () => {
+  const { blocked, todo } = review(good());
+  assert.deepEqual([blocked, todo], [[], []]);
+  assert.match(summaryOf(good().detail), /怎么参加\n1\. 注册账号\n2\. 提交作品/);
 });
-test('140 字以上就够；官网没写的几项可以省略，三项必填', () => {
+test('字数不足、缺项只提醒，照常发布', () => {
+  const entry = { ...good(), title: 'Example Hackathon', detail: { benefits: ['奖金 1 万美元'] } };
+  const { blocked, todo } = review(entry);
+  assert.deepEqual(blocked, []);
+  for (const pattern of [/补 detail\.eligibility/, /补 detail\.steps/, /回官网补写/, /标题补上中文/]) assert.match(todo.join('\n'), pattern);
+  assert.deepEqual(review({ ...good(), detail: undefined }).blocked, []);
+});
+test('官网没写的几项可以省略', () => {
   const entry = good();
   for (const key of ['about', 'dates', 'deliverables', 'limits', 'fit']) delete entry.detail[key];
   entry.detail.eligibility = '字'.repeat(140);
-  assert.deepEqual(problemsOf(entry, now), []);
-  assert.match(requestBody(entry, '2026-12-26').summary, /^能拿到什么\n/);
-  for (const key of ['benefits', 'eligibility', 'steps']) {
-    const without = good();
-    delete without.detail[key];
-    has(without, new RegExp(`缺 detail\\.${key}`));
-  }
-  has({ ...good(), detail: { ...good().detail, limits: '' } }, /官网没写就省略/);
+  assert.deepEqual(review(entry).todo, []);
 });
-test('太短、缺段、已截止都不合格', () => {
-  const short = good();
-  for (const key of ['about', 'eligibility', 'deliverables', 'limits', 'fit']) short.detail[key] = '很短';
-  has(short, /详情只有 \d+ 字/);
-  has({ ...good(), detail: undefined, summary: '一两句话' }, /缺 detail\.benefits/);
-  has({ ...good(), deadline: '2026-12-24T00:00:00Z' }, /已经截止/);
-  has({ ...good(), deadline: '2027-01-26' }, /带时区/);
-});
-test('内部备注和没翻译的词都拦住，不管在哪个字段', () => {
+test('内部备注、缺标题或网址、格式坏的不发布', () => {
   for (const word of ['待确认', '待核实', '官网核实', '须核', 'TBA', '⚠️', 'Rolling', 'global']) {
-    has({ ...good(), prize: `奖金 ${word}` }, /内部备注/);
+    blocked({ ...good(), prize: `奖金 ${word}` }, /内部备注/);
     const entry = good();
     entry.detail.dates.push(`日期 ${word}`);
-    has(entry, /内部备注/);
+    blocked(entry, /内部备注/);
   }
+  blocked({ ...good(), title: '' }, /缺 title/);
+  blocked({ ...good(), url: undefined }, /缺 url/);
+  blocked({ ...good(), deadline: '2027-01-26' }, /带时区/);
 });
-test('奖金没公布、长期开放时，旧奖金和旧截止日期会被清空', () => {
+test('已结束的不当新条目发，线上已有的可以改成已结束', () => {
+  blocked({ ...good(), deadline: '2026-12-24T00:00:00Z' }, /已经截止/);
+  const ended = { ...good(), title: '已结束：Example Hackathon', ended: true, deadline: '2026-12-24T00:00:00Z' };
+  blocked(ended, /不当新条目发/, new Map());
+  const live = new Map([[urlKey('https://www.example.com/hack/'), '旧介绍']]);
+  assert.deepEqual(review(ended, live).blocked, []);
+  assert.equal(requestBody(ended, '2026-12-26', live).deadline, null);
+  blocked({ ...ended, title: 'Example Hackathon' }, /标题要写明/, live);
+});
+test('没有奖金和截止日期时清空旧值；太短时不覆盖线上写好的介绍', () => {
   const entry = good();
   delete entry.prize;
   delete entry.deadline;
-  assert.deepEqual(problemsOf(entry, now), []);
   const body = requestBody(entry, '2026-12-26');
-  assert.equal(body.prize, '');
-  assert.equal(body.deadline, null);
-  has({ ...good(), prize: '' }, /不写 prize/);
-});
-test('同一网址写两次', () => {
-  const [first, second] = checkEntries([good(), { ...good(), url: 'https://www.example.com/hack/' }], now);
-  assert.deepEqual(first.problems, []);
-  assert.match(second.problems.join(), /写了两次/);
+  assert.deepEqual([body.prize, body.deadline], ['', null]);
+  const short = { ...good(), detail: { benefits: ['奖金 1 万美元'] } };
+  const live = new Map([[urlKey(short.url), '字'.repeat(200)]]);
+  assert.equal('summary' in requestBody(short, '2026-12-26', live), false);
+  assert.equal('summary' in requestBody(short, '2026-12-26'), true);
 });
 test('字数按汉字和英文词算', () => {
   assert.equal(wordCount('最高 $5,000 美元，AWS Activate。'), 7);
-  assert.ok(summaryOf(good().detail).length > 0);
 });
