@@ -4,7 +4,7 @@ name: Sync Hackathon Radar to Opportunities DB
 # 本 workflow 在 push 时把本次改动的 JSON 逐条 POST 给 prod /admin-cms/opportunities/upsert
 # （按 url 去重，直接发布 isPublished: true —— 老板 2026-07-11 拍板），
 # 学习中心「搞钱机会」tab 和公开页 /opportunities 即时可见。
-# 发布前逐条检查（scripts/opportunities/entries.mjs）：详情不足 400 字、含内部备注、已截止的
+# 发布前逐条检查（scripts/opportunities/entries.mjs）：详情不足 140 字、含内部备注、已截止的
 # 都不发布，并让本次运行报错；合格的条目照常发布。
 # 手册见 ROUTINE_MARKETING_TOPICS.md Phase 2.5；schema 见 hackathon-radar/_SOURCES.md。
 
