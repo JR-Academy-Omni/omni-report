@@ -45,12 +45,42 @@ Write `marketing-topics/$DATE.md` 骨架（_TBD_ 占位）。commit: `feat(marke
    - 给学员的行动建议 / 给 marketing 的内容钩子
    commit `feat(hackathon-radar): scaffold $DATE` + push。
 3. 按 `_SOURCES.md` 逐面 WebSearch 当期状态，分 2-3 批 Edit + commit + push。**🇦🇺 澳洲本地生态最高优先**：孵化器/加速器开营动态（Antler / Startmate / Google AI First AU / Techstars / Skalata / Cicada / UNSW Founders / INCUBATE / MAP / UQ Ventures / Stone & Chalk / LaunchVic 系——谁开了新 cohort、申请截止哪天、要不要股权）写进「🇦🇺 本地生态雷达」段，**哪怕当期没有本地 hackathon 这段也必须有内容**；政府 grant（RDTI / CSIRO Kick-Start / AI Adopt / EMDG / 州级 voucher）round 变动也归这段。
-4. 硬规则：澳洲条目 🇦🇺 标记并置于各段最前；开营/截止日期必须当期核实出处（官网/官方公告链接），查不到确切日期写「⚠️ 日期待确认」，禁止凭记忆编造；无确切官网/报名 URL 的条目不收录。
-5. **结构化 sidecar（必做）**：Write `hackathon-radar/$DATE.json` —— 顶层数组，把本期报告里**有确切 URL 的机会条目**（不含 Solo Founder 案例）逐条结构化：
+4. 硬规则：澳洲条目 🇦🇺 标记并置于各段最前；开营/截止日期必须当期核实出处（官网/官方公告链接），禁止凭记忆编造；无确切官网/报名 URL 的条目不收录。没查到的日期、金额，只在内部报告 `hackathon-radar/$DATE.md` 里记一笔，不进 json。
+5. **发给用户的条目（必做）**：Write `hackathon-radar/$DATE.json`。这份 json 会原样显示在 App 和学习中心，读者是普通用户，不是我们自己。
+   **先打开官网再写。** 每条都要读过官方页面（活动页、规则页、常见问题），搜索结果的摘要不算。官网打不开，或官网内容不够写满 400 字，就不收录，在 md 里记一笔即可。一期只有两三条合格也可以，宁少勿短。
+   顶层是数组，每条格式如下，`detail` 八项全部必填：
    ```json
-   [{ "type": "hackathon|prize|accelerator|grant", "title": "…", "organizer": "…", "prize": "奖金/权益原文", "deadline": "2026-07-22T13:59:00.000Z 或省略(rolling/待确认)", "url": "https://确切官网或报名页", "region": "限谁申请，不是举办地：全球都能申请填 global，只限当地申请的填国家代码 AU/NZ/SG/MY/US/GB/CN", "summary": "一两句人话说明适合谁；只限当地的要写明，例如「仅限美国注册公司」" }]
+   [{
+     "type": "hackathon|prize|accelerator|grant",
+     "title": "中文说清好处，后面保留英文原名，例如：线上做语音应用，争 3 万美元奖金：Twilio Voice AI Hackathon",
+     "organizer": "主办方",
+     "prize": "奖金或额度的具体数字；主办方没公布就省略这个字段",
+     "deadline": "2027-01-26T01:00:00.000Z；长期开放或没有截止日期就省略这个字段",
+     "url": "https://官网或报名页",
+     "region": "限谁申请，不是举办地：全球都能申请填 global，只限当地申请的填 AU/NZ/SG/MY/US/GB/CN",
+     "detail": {
+       "about": "这是什么：谁办的、做什么、线上还是线下、持续多久",
+       "benefits": ["能拿到什么：每一档奖金、额度或服务各写一条，写明金额和条件"],
+       "eligibility": "谁能报：学生、个人还是公司，年龄、国家、公司年限等要求；必须写明人在澳洲能不能报",
+       "steps": ["怎么参加：从打开哪个页面到提交，一步一条"],
+       "dates": ["关键日期：报名、开始、截止、公布结果，换算成澳洲东部时间，并注明布里斯班和悉尼时间"],
+       "deliverables": "要交什么：代码、演示视频、申请表、公司材料等",
+       "limits": "费用和限制：报名费、占多少股份、额度有效期、不能参加的情况",
+       "fit": "适合谁，以及谁不必花时间"
+     }
+   }]
    ```
-   规则：deadline 不确定就**省略字段**（不许编 ISO 日期）；url 必须是报告里核实过的那个；🇦🇺 条目 region 填 "AU"。push 后 GitHub Action 会自动 upsert 进 prod 机会库并**直接发布**（按 url 去重，重复无害），学习中心「搞钱机会」tab 即时可见。
+   写法：
+   - 详情八项合计 **400 字以上**，只写官网上有的事实，不凑字、不编。官网没说的事不写；对读者有用的直接用正常的话说，例如「主办方还没公布奖金」「官网没有写截止日期」。
+   - 官网没写澳洲能不能报，就照官网列出的国家范围写，不替主办方下结论。
+   - json 里**禁止出现**：待确认、待核实、官网核实、须核、TBA、⚠️、Rolling、global（`region` 字段的值除外；活动英文原名里的 Global 可以保留），也不写给同事看的话。长期开放写「长期开放申请」，全球写「全球都能报」。查证备注只能写在内部报告 md 里。
+   - 不用 Markdown 标记（`**`、`#`、链接语法），App 会原样显示。
+   - 已经截止的、上一届的不收录；同一个活动只写一条，用官方页面的网址，并沿用上期 json 用过的网址。
+   提交前运行，全部合格再 push：
+   ```bash
+   node scripts/opportunities/sync.mjs --check hackathon-radar/$DATE.json
+   ```
+   不合格的，能照官网补全就补全，补不全就从 json 删掉。push 后 GitHub Action 会用同一套检查再查一遍：不合格的条目不发布，并让这次运行报错；合格的直接发布到 App 和学习中心「搞钱机会」。
 6. 完成后 commit `feat(hackathon-radar): complete $DATE` + push（md 和 json 一起）。
 
 ━━━━━━━━━━━━━━
@@ -83,6 +113,7 @@ Write `marketing-topics/$DATE.md` 骨架（_TBD_ 占位）。commit: `feat(marke
 ━━━━━━━━━━━━━━
 - [ ] marketing-topics/$DATE.md 已 push（4 commit）
 - [ ] hackathon-radar/$DATE.md 已 push 且含「🇦🇺 本地生态雷达」段（孵化器开营动态非空）
+- [ ] hackathon-radar/$DATE.json 每条都读过官网，`sync.mjs --check` 全部合格
 - [ ] Notion 页面创建且含全文
 - [ ] 5 热点 + 5 讲座 + 3 活动 + 2-3 联名 + 2-3 长尾
 - [ ] 0 条 AI 味
