@@ -47,7 +47,9 @@ Write `marketing-topics/$DATE.md` 骨架（_TBD_ 占位）。commit: `feat(marke
 3. 按 `_SOURCES.md` 逐面 WebSearch 当期状态，分 2-3 批 Edit + commit + push。**🇦🇺 澳洲本地生态最高优先**：孵化器/加速器开营动态（Antler / Startmate / Google AI First AU / Techstars / Skalata / Cicada / UNSW Founders / INCUBATE / MAP / UQ Ventures / Stone & Chalk / LaunchVic 系——谁开了新 cohort、申请截止哪天、要不要股权）写进「🇦🇺 本地生态雷达」段，**哪怕当期没有本地 hackathon 这段也必须有内容**；政府 grant（RDTI / CSIRO Kick-Start / AI Adopt / EMDG / 州级 voucher）round 变动也归这段。
 4. 硬规则：澳洲条目 🇦🇺 标记并置于各段最前；开营/截止日期必须当期核实出处（官网/官方公告链接），禁止凭记忆编造；无确切官网/报名 URL 的条目不收录。没查到的日期、金额，只在内部报告 `hackathon-radar/$DATE.md` 里记一笔，不进 json。
 5. **发给用户的条目（必做）**：Write `hackathon-radar/$DATE.json`。这份 json 会原样显示在 App 和学习中心，读者是普通用户，不是我们自己。
-   **先打开官网再写。** 每条都要读过官方页面（活动页、规则页、常见问题），搜索结果的摘要不算。官网打不开，或写不出「能拿到什么、谁能报、怎么参加」，就不收录，在 md 里记一笔即可。一期只有两三条合格也可以。
+   **找到一条，写完一条，再找下一条。** 每找到一个机会，当场按顺序打开官网活动页、规则页、常见问题、报名页（用 `curl -sL`），一边读一边把下面各项写完整，写进 json，再去找下一个。不要先攒一串标题，最后再补介绍。搜索结果的摘要不算读过官网。
+   官网打不开时，找主办方自己的其他官方页面（主办方官网、公告、政府网站）；都读不到就不收录，在 md 里记一笔。
+   线上已经有详细介绍、官网也没有变化的，不用重复写进 json。
    顶层是数组，每条格式如下。`detail` 里 `benefits`、`eligibility`、`steps` 必填；其他几项官网写了就要写，官网没有才省略：
    ```json
    [{
@@ -71,16 +73,18 @@ Write `marketing-topics/$DATE.md` 骨架（_TBD_ 占位）。commit: `feat(marke
    }]
    ```
    写法：
-   - 官网内容多就写多写全，每一档奖金、每条资格和限制都写到；**最低 140 字**，不到的不发。只写官网上有的事实，不编，不为凑字数写空话。官网没说的事不写；对读者有用的直接用正常的话说，例如「主办方还没公布奖金」「官网没有写截止日期」。
+   - 官网内容多就写多写全，每一档奖金、每条资格和限制都写到；**最少 140 字**。只写官网上有的事实，不编，不为凑字数写空话。官网没说的事不写；对读者有用的直接用正常的话说，例如「主办方还没公布奖金」「官网没有写截止日期」。
    - 官网没写澳洲能不能报，就照官网列出的国家范围写，不替主办方下结论。
    - json 里**禁止出现**：待确认、待核实、官网核实、须核、TBA、⚠️、Rolling、global（`region` 字段的值除外；活动英文原名里的 Global 可以保留），也不写给同事看的话。长期开放写「长期开放申请」，全球写「全球都能报」。查证备注只能写在内部报告 md 里。
    - 不用 Markdown 标记（`**`、`#`、链接语法），App 会原样显示。
-   - 已经截止的、上一届的不收录；同一个活动只写一条，用官方页面的网址，并沿用上期 json 用过的网址。
-   提交前运行，全部合格再 push：
+   - 已经截止的、上一届的不当新条目写。以前发过的活动结束了，就更新那一条：沿用原来的网址，标题和开头写明「已结束」，写清这一届的情况，官网有下一届信息就写上，并加 `"ended": true`。
+   - 同一个活动只写一条，用官方页面的网址，并沿用以前 json 用过的网址。
+   写完自查：
    ```bash
    node scripts/opportunities/sync.mjs --check hackathon-radar/$DATE.json
    ```
-   不合格的，能照官网补全就补全，补不全就从 json 删掉。push 后 GitHub Action 会用同一套检查再查一遍：不合格的条目不发布，并让这次运行报错；合格的直接发布到 App 和学习中心「搞钱机会」。
+   列为「要补写」的，**回官网把缺的内容补上**，不要从 json 删掉，也不要凑字；列为「没发布」的，照提示改好。都处理完再 push。
+   push 后 GitHub Action 发布到 App 和学习中心「搞钱机会」。没补完的也会照常发布，并列在运行摘要里，下一期开工先补这些；只有带内部备注、缺标题或网址、格式坏、新条目已截止的不发布。
 6. 完成后 commit `feat(hackathon-radar): complete $DATE` + push（md 和 json 一起）。
 
 ━━━━━━━━━━━━━━
@@ -113,7 +117,7 @@ Write `marketing-topics/$DATE.md` 骨架（_TBD_ 占位）。commit: `feat(marke
 ━━━━━━━━━━━━━━
 - [ ] marketing-topics/$DATE.md 已 push（4 commit）
 - [ ] hackathon-radar/$DATE.md 已 push 且含「🇦🇺 本地生态雷达」段（孵化器开营动态非空）
-- [ ] hackathon-radar/$DATE.json 每条都读过官网，`sync.mjs --check` 全部合格
+- [ ] hackathon-radar/$DATE.json 每条都读过官网，`sync.mjs --check` 没有要补写的
 - [ ] Notion 页面创建且含全文
 - [ ] 5 热点 + 5 讲座 + 3 活动 + 2-3 联名 + 2-3 长尾
 - [ ] 0 条 AI 味
