@@ -1,0 +1,355 @@
+[
+ {
+  "type": "accelerator",
+  "title": "OpenAI for Australia 创业支持计划",
+  "url": "https://openai.com/global-affairs/openai-for-australia",
+  "region": "AU",
+  "summary": "OpenAI 与 Blackbird、Square Peg、AirTree 等澳洲风投合作的创业支持计划，提供 API 额度、OpenAI 工程师的技术指导，以及产品扩展、合规和安全方面的工作坊。",
+  "organizer": "OpenAI / Blackbird / Square Peg / AirTree",
+  "prize": "参与的创业公司最高可得 $15,000 美元 API 额度，外加技术指导"
+ },
+ {
+  "type": "hackathon",
+  "title": "DeveloperWeek 2027 Hackathon",
+  "url": "https://developerweek-2027-hackathon.devpost.com/",
+  "region": "global",
+  "summary": "线上参赛，1 月 25 日至 2 月 11 日（美国太平洋时间），围绕赞助商给出的挑战做 AI 或 API 应用，适合有开发基础的人。",
+  "organizer": "DeveloperWeek",
+  "prize": "奖品总价值 $12,500 美元"
+ },
+ {
+  "type": "hackathon",
+  "title": "DeveloperWeek 2027 Hackathon",
+  "url": "https://www.developerweek.com/NYC/hackathon/",
+  "region": "global",
+  "summary": "可以线上参加，也可以 2 月 10 日至 11 日到美国 Santa Clara 现场参加，方向是 AI 应用和 API 集成，1 月 25 日开始。",
+  "organizer": "DeveloperWeek / Devpost",
+  "prize": "奖品总价值 $12,500 美元"
+ },
+ {
+  "type": "hackathon",
+  "title": "Cosmo Hacks 2026",
+  "url": "https://cosmohacks.devpost.com/",
+  "region": "global",
+  "summary": "面向 13–18 岁高中生的黑客松，主题是用科技改善学生和社区生活，作品提交截至 2027 年 1 月 18 日。",
+  "organizer": "Cosmo Hacks / Devpost",
+  "prize": "奖项以活动官网公布的为准"
+ },
+ {
+  "type": "hackathon",
+  "title": "GenHacks",
+  "url": "https://genhacks-open.devpost.com/",
+  "region": "global",
+  "summary": "做 AI、智能体或开发工具方向的作品，适合学生，一个人也能参加。美国东部时间 12 月 26 日 17:00 截止，即布里斯班 12 月 27 日 08:00、悉尼 09:00。",
+  "organizer": "社区 / Devpost",
+  "prize": "奖项以活动官网公布的为准"
+ },
+ {
+  "type": "grant",
+  "title": "NSW MVP Ventures 2026-27 Round 1",
+  "url": "https://www.nsw.gov.au/mvp",
+  "region": "AU",
+  "summary": "新州政府的配对资助，适合总部在新州、正在开发创新产品的初创公司，悉尼时间 2027 年 1 月 20 日下午 2 点截止。",
+  "organizer": "NSW Government",
+  "prize": "需要自己配对出资，近期获批项目多为 $30,000–$75,000 澳元"
+ },
+ {
+  "type": "accelerator",
+  "title": "AWS Activate Founders",
+  "url": "https://aws.amazon.com/activate/",
+  "region": "global",
+  "summary": "适合还没拿到机构投资、准备使用 AWS 的初创公司，长期开放申请。",
+  "organizer": "Amazon Web Services",
+  "prize": "先得 $1,000 美元 AWS 额度，部分申请者可增至 $5,000 美元"
+ },
+ {
+  "type": "accelerator",
+  "title": "Google Cloud for Startups",
+  "url": "https://cloud.google.com/startup",
+  "region": "global",
+  "summary": "Google Cloud 的创业支持计划，按融资阶段给额度，长期开放申请。",
+  "organizer": "Google",
+  "prize": "最高 $350,000 美元 Google Cloud 额度（AI 初创公司，分两年）"
+ },
+ {
+  "type": "accelerator",
+  "title": "本期已满，暂停申请：Claude Startups 创业支持计划",
+  "url": "https://www.anthropic.com/startups",
+  "region": "global",
+  "summary": "本期已满，暂停申请。想知道下一期什么时候开放，可以在官网订阅 Claude Startup 通讯。这是 Anthropic 给早期创业者的 Claude 支持计划，现有成员可享合作公司提供的优惠和额度，总价值最高 $45,000 美元。",
+  "organizer": "Anthropic",
+  "prize": "现有成员可享总价值最高 $45,000 美元的合作公司优惠和额度"
+ },
+ {
+  "type": "grant",
+  "title": "本期已满，暂停申请：Claude Startups 创业支持计划",
+  "url": "https://claude.com/programs/startups",
+  "region": "global",
+  "summary": "本期已满，暂停申请。这是 Anthropic 给早期创业者的 Claude 支持计划。如果投资你的风投是 Anthropic 的合作伙伴，可以通过对方申请额度。",
+  "organizer": "Anthropic",
+  "prize": "合作风投投资的公司最高可另得 $100,000 美元 API 额度"
+ },
+ {
+  "type": "accelerator",
+  "title": "Google for Startups AI First Australia 2027 Interest List",
+  "url": "https://startup.google.com/programs/accelerator/ai-first/australia",
+  "region": "AU",
+  "summary": "Google 面向澳洲 AI 初创公司的加速器，适合种子轮到 A 轮的团队。2026 年这一期已经结束。",
+  "organizer": "Google"
+ },
+ {
+  "type": "accelerator",
+  "title": "Antler Australia AUS17",
+  "url": "https://www.antler.co/australia",
+  "region": "AU",
+  "summary": "悉尼、墨尔本、布里斯班三地，2027 年 2 月 8 日开营，建议尽早申请。适合想全职创业、正在找联合创始人的人。",
+  "organizer": "Antler"
+ },
+ {
+  "type": "accelerator",
+  "title": "Antler Australia AUS17 Residency",
+  "url": "https://www.antler.co/location/australia",
+  "region": "AU",
+  "summary": "2027 年 2 月 8 日开营，建议尽早申请。没有联合创始人也能报名，驻场期间组队。",
+  "organizer": "Antler"
+ },
+ {
+  "type": "accelerator",
+  "title": "Antler Australia 2027-02-08 Cohort",
+  "url": "https://www.antler.co/cohort-start-dates",
+  "region": "AU",
+  "summary": "布里斯班、墨尔本、悉尼三城同期开营，建议尽早申请，适合想找联合创始人的人。",
+  "organizer": "Antler",
+  "prize": "2027 年 2 月 8 日开营"
+ },
+ {
+  "type": "accelerator",
+  "title": "Antler Australia AUS17",
+  "url": "https://antler.co/apply",
+  "region": "AU",
+  "summary": "2027 年 2 月 8 日在悉尼、墨尔本、布里斯班开营，建议尽早申请。",
+  "organizer": "Antler"
+ },
+ {
+  "type": "prize",
+  "title": "Nebius × NVIDIA Global AI Hackathon 2026",
+  "url": "https://internshala.com/competitions/nebius-x-nvidia-global-ai-hackathon-2026/",
+  "region": "global",
+  "summary": "作品提交已于 2026 年 10 月 30 日截止，不再接受新的参赛者。",
+  "organizer": "Nebius / NVIDIA"
+ },
+ {
+  "type": "hackathon",
+  "title": "ElevenLabs × BlackBird Foundry Worldwide Hackathon（AU 分赛道）",
+  "url": "https://sydney.aitinkerers.org/hackathons/h_wbUH8g89uD0",
+  "region": "AU",
+  "summary": "语音 AI 和对话智能体方向的黑客松，澳洲和新西兰的分赛道由各城市的 AI Tinkerers 组织。",
+  "organizer": "ElevenLabs / BlackBird Foundry / AI Tinkerers",
+  "prize": "全球奖池 $200,000 美元以上"
+ },
+ {
+  "type": "grant",
+  "title": "AI Adopt Centres（澳洲 AI 应用计划）",
+  "url": "https://business.gov.au/grants-and-programs/artificial-intelligence-ai-adopt-program",
+  "region": "AU",
+  "summary": "澳洲中小企业可以申请免费的 AI 服务，包括培训、一对一咨询和 AI 应用规划，适合已经在经营的企业。",
+  "organizer": "Australian Government / DCCEEW"
+ },
+ {
+  "type": "hackathon",
+  "title": "AI Genesis 2026 / Rise of AI Agents Hackathon",
+  "url": "https://lablab.ai/ai-hackathons/ai-genesis-2026/live",
+  "region": "global",
+  "summary": "自主 AI 智能体主题的黑客松，2026 年 11 月 2 日结束开发，11 月 3 日在迪拜展示，活动已经结束。",
+  "organizer": "lablab.ai × /function1 AI Conference",
+  "prize": "奖项以活动官网公布的为准"
+ },
+ {
+  "type": "accelerator",
+  "title": "Skalata Ventures",
+  "url": "https://skalata.vc/",
+  "region": "AU",
+  "summary": "Skalata 已改名 Tall Order，是墨尔本的早期风投，给 AI 创业团队投第一笔钱。这是股权投资，不是补助。",
+  "organizer": "Skalata Ventures",
+  "prize": "首笔投资最高 100 万澳元"
+ },
+ {
+  "type": "accelerator",
+  "title": "Skalata Ventures Seed Program",
+  "url": "https://skalata.vc",
+  "region": "AU",
+  "summary": "Skalata 已改名 Tall Order，是墨尔本的早期风投，投资后会陪团队从第一个客户做到产品被市场接受。这是股权投资，不是补助。",
+  "organizer": "Skalata Ventures",
+  "prize": "首笔投资最高 100 万澳元"
+ },
+ {
+  "type": "accelerator",
+  "title": "Cicada Assemble — Innovation Victoria",
+  "url": "https://www.cicadainnovations.com/support/assemble/assemble-innovic",
+  "region": "AU",
+  "summary": "面向维州科学和工程方向的创业者，要求技术已经过验证、有自己的知识产权。软件和 AI 项目要用来解决工业或物理世界的问题，并能参加线下环节。这不是现金补助。",
+  "organizer": "Cicada Innovations / Innovation Victoria",
+  "prize": "免费参加 16 周课程，不占股份，结业后还有最长 12 个月的支持"
+ },
+ {
+  "type": "hackathon",
+  "title": "WeAreDevelopers Hackathon 2026",
+  "url": "https://lablab.ai/ai-hackathons/wearedevelopers-hackathon",
+  "region": "global",
+  "summary": "AI 全栈开发方向的黑客松，2026 年 9 月 18 日至 25 日举行，活动已经结束。",
+  "organizer": "WeAreDevelopers × lablab.ai",
+  "prize": "奖项以活动官网公布的为准"
+ },
+ {
+  "type": "hackathon",
+  "title": "TechEx Amsterdam Hackathon 2026",
+  "url": "https://lablab.ai/ai-hackathons/techex-amsterdam-hackathon",
+  "region": "global",
+  "summary": "2026 年 10 月 16 日至 19 日线上开发的黑客松，活动已经结束。",
+  "organizer": "TechEx Events × lablab.ai",
+  "prize": "奖项以活动官网公布的为准"
+ },
+ {
+  "type": "hackathon",
+  "title": "FoundersHack Sydney 2026",
+  "url": "https://foundershack-sydney-2026-28444.devpost.com/",
+  "region": "AU",
+  "summary": "悉尼的跨校黑客松，时长 60 多小时，适合想接触澳洲创业圈的学生。",
+  "organizer": "跨悉尼高校创业社团",
+  "prize": "现金奖和向风投路演的机会"
+ },
+ {
+  "type": "grant",
+  "title": "CSIRO Kick-Start",
+  "url": "https://www.csiro.au/en/work-with-us/funding-programs/sme/csiro-kick-start/",
+  "region": "AU",
+  "summary": "长期开放申请。澳洲初创公司和中小企业与 CSIRO 研究人员合作做研发，CSIRO 按你的出资配对。意向可发邮件到 kickstart@csiro.au。",
+  "organizer": "CSIRO"
+ },
+ {
+  "type": "accelerator",
+  "title": "LaunchVic AI & DeepTech 孵化器资助计划",
+  "url": "https://launchvic.org/funding-news/launchvic-announces-new-grant-round-for-ai-and-deeptech-startup-support/",
+  "region": "AU",
+  "summary": "维州政府资助 9 家机构为 AI 和深科技创业者开办课程，各机构分别招生。LaunchVic 现已并入 Innovation Victoria。",
+  "organizer": "LaunchVic（维多利亚州政府）",
+  "prize": "$350 万澳元，资助 9 家机构开办创业课程"
+ },
+ {
+  "type": "accelerator",
+  "title": "Startmate Summer '27 Accelerator",
+  "url": "https://www.startmate.com/accelerator/program",
+  "region": "AU",
+  "summary": "澳洲和新西兰的创业加速器。2027 夏季这一期已于 2026 年 11 月 8 日截止申请，下一期是 2027 冬季，现在可以登记意向。",
+  "organizer": "Startmate",
+  "prize": "$120,000 澳元股权投资"
+ },
+ {
+  "type": "accelerator",
+  "title": "Growth Accelerator Program（South Australia）",
+  "url": "https://business.sa.gov.au/programs/growth-accelerator-program",
+  "region": "AU",
+  "summary": "面向南澳成熟的中小企业，不是现金补助。要求有 ABN、已登记 GST、连续经营至少 3 年，近三个财年中有一年营收或运营支出达到 150 万澳元（偏远和乡镇地区 75 万澳元）。",
+  "organizer": "Government of South Australia × South Australian Business Chamber",
+  "prize": "9 个月的工作坊、导师指导和能力评估，自付 $1,200 澳元"
+ },
+ {
+  "type": "grant",
+  "title": "AI Adopt Centres — SME 免费 AI 服务",
+  "url": "https://business.gov.au/expertise-and-advice/ai-adopt-centres",
+  "region": "AU",
+  "summary": "面向从事跨州或国际贸易、属于国家重点行业的澳洲中小企业，提供免费培训、一对一咨询、AI 应用规划、技术演示和安全使用指导。",
+  "organizer": "澳大利亚联邦政府 / AI Adopt Program",
+  "prize": "免费的专业 AI 服务"
+ },
+ {
+  "type": "grant",
+  "title": "CSIRO Innovate to Grow",
+  "url": "https://business.gov.au/grants-and-programs/innovate-to-grow",
+  "region": "AU",
+  "summary": "面向在澳洲注册经营、有 ABN、员工不到 200 人、正在考虑做研发的中小企业。每个月开一期，每期面向一个行业。这不是现金补助。",
+  "organizer": "CSIRO",
+  "prize": "免费 8 周研发辅导"
+ },
+ {
+  "type": "accelerator",
+  "title": "CSIRO ON Accelerate 11",
+  "url": "https://www.csiro.au/ON-Accelerate",
+  "region": "AU",
+  "summary": "面向 3–6 人的科研团队，成员要包括澳洲大学或公共研究机构的研究人员、博士生，或近 24 个月内的毕业生。至少 3 名核心成员要参加线下活动。",
+  "organizer": "CSIRO",
+  "prize": "入营后每队 $20,000 澳元，表现突出的团队最高再得 $80,000 澳元"
+ },
+ {
+  "type": "grant",
+  "title": "AWS Activate",
+  "url": "https://aws.amazon.com/startups/credits",
+  "region": "global",
+  "summary": "拿到机构投资的 B 轮前初创公司可以申请，全球都能报，长期开放申请。",
+  "organizer": "Amazon Web Services",
+  "prize": "最高 $200,000 美元 AWS 额度"
+ },
+ {
+  "type": "grant",
+  "title": "Microsoft Founders Hub",
+  "url": "https://foundershub.startups.microsoft.com",
+  "region": "global",
+  "summary": "微软的创业支持计划，全球都能报，长期开放申请。",
+  "organizer": "Microsoft",
+  "prize": "最高 $150,000 美元 Azure 额度"
+ },
+ {
+  "type": "grant",
+  "title": "Microsoft Founders Hub",
+  "url": "https://www.microsoft.com/en-au/startups",
+  "region": "AU",
+  "summary": "微软的创业支持计划，不占股份，长期开放申请。",
+  "organizer": "Microsoft",
+  "prize": "最高 $150,000 美元 Azure 额度"
+ },
+ {
+  "type": "accelerator",
+  "title": "Y Combinator 2027 年春季批次",
+  "url": "https://ycombinator.com/apply",
+  "region": "US",
+  "summary": "Y Combinator 投资早期创业公司，在旧金山线下进行。目前接受 2027 年春季批次的申请，按时申请截止到悉尼时间 2 月 23 日下午 3 点。",
+  "organizer": "Y Combinator",
+  "deadline": "2027-02-23T04:00:00.000Z"
+ },
+ {
+  "type": "accelerator",
+  "title": "Founder Institute Australia — Sydney Summer 2027",
+  "url": "https://fi.co/apply/15091",
+  "region": "AU",
+  "summary": "早期创业者的线上线下混合课程，悉尼班，适合还在想点子或刚起步的人。申请免费；课程进行到约三分之二时，要承诺给出未来 2.5% 的股份。",
+  "organizer": "Founder Institute",
+  "prize": "报名费 $999–$1,649 美元，前三周可全额退款"
+ },
+ {
+  "type": "accelerator",
+  "title": "Founder Institute Australia — Melbourne Spring 2027",
+  "url": "https://fi.co/core/15190",
+  "region": "AU",
+  "summary": "早期创业者的线上线下混合课程，墨尔本班，适合还在想点子或刚起步的人。申请免费；课程进行到约三分之二时，要承诺给出未来 2.5% 的股份。",
+  "organizer": "Founder Institute",
+  "prize": "报名费 $999–$1,649 美元，前三周可全额退款"
+ },
+ {
+  "type": "grant",
+  "title": "联邦CRC AI Accelerator（$5000万）",
+  "url": "https://www.industry.gov.au/science-technology-and-innovation/cooperative-research-centres",
+  "region": "AU",
+  "summary": "联邦政府的研究合作资助，重点支持 AI，预计 2027 年开放申请，由研究机构和企业组成联合体申报，个人不能直接申请。",
+  "organizer": "澳大利亚联邦政府 / 工业科学部",
+  "prize": "计划总额约 $5,000 万澳元"
+ },
+ {
+  "type": "accelerator",
+  "title": "Stone & Chalk Resident Program",
+  "url": "https://www.stoneandchalk.com.au/forms/startup-application/",
+  "region": "AU",
+  "summary": "悉尼、墨尔本、阿德莱德的科技创业办公空间，填表即可申请入驻，适合需要办公场地和本地人脉的科技创业团队。",
+  "organizer": "Stone & Chalk",
+  "prize": "灵活工位、独立办公室和创业社群"
+ }
+]
