@@ -1,7 +1,7 @@
 // 比赛雷达条目的发布标准。规则说明见 ROUTINE_MARKETING_TOPICS.md Phase 2.5 第 5 步。
 const TYPES = new Set(['hackathon', 'prize', 'accelerator', 'grant']);
 const REGIONS = new Set(['AU', 'NZ', 'SG', 'MY', 'US', 'GB', 'CN', 'global']);
-export const MIN_WORDS = 400;
+export const MIN_WORDS = 140;
 
 // 用户看到的小标题，顺序就是展示顺序。
 export const SECTIONS = [
@@ -15,6 +15,8 @@ export const SECTIONS = [
   ['fit', '适合谁']
 ];
 const LISTS = new Set(['benefits', 'steps', 'dates']);
+// 其他几项官网没写就省略，不为此整条不收。
+const REQUIRED = new Set(['benefits', 'eligibility', 'steps']);
 
 // 查证备注和没翻译的词。只写在内部报告 md 里，不能发给用户。
 // global 只拦小写，活动英文名里的 Global 不受影响。
@@ -35,7 +37,7 @@ export function wordCount(text) {
 const filled = value => typeof value === 'string' && value.trim() !== '';
 
 export function summaryOf(detail) {
-  return SECTIONS.map(([key, heading]) => {
+  return SECTIONS.filter(([key]) => detail[key] !== undefined).map(([key, heading]) => {
     const value = detail[key];
     if (!LISTS.has(key)) return `${heading}\n${value.trim()}`;
     const lines = value.map((line, i) => (key === 'steps' ? `${i + 1}. ` : '· ') + line.trim());
@@ -58,18 +60,21 @@ export function problemsOf(entry, now = new Date()) {
   }
 
   const detail = entry.detail ?? {};
-  const missing = SECTIONS.filter(([key]) =>
-    LISTS.has(key)
+  const invalid = SECTIONS.filter(([key]) => {
+    if (detail[key] === undefined) return REQUIRED.has(key);
+    return LISTS.has(key)
       ? !(Array.isArray(detail[key]) && detail[key].length > 0 && detail[key].every(filled))
-      : !filled(detail[key])
-  );
-  for (const [key, heading] of missing) problems.push(`缺 detail.${key}（${heading}）`);
+      : !filled(detail[key]);
+  });
+  for (const [key, heading] of invalid) {
+    problems.push(REQUIRED.has(key) ? `缺 detail.${key}（${heading}）` : `detail.${key}（${heading}）是空的，官网没写就省略`);
+  }
 
   let text = [entry.title, entry.organizer, entry.prize, JSON.stringify(detail)].filter(filled).join('\n');
-  if (missing.length === 0) {
+  if (invalid.length === 0) {
     const summary = summaryOf(detail);
     const words = wordCount(summary);
-    if (words < MIN_WORDS) problems.push(`详情只有 ${words} 字，至少 ${MIN_WORDS} 字；官网内容不够就不要收录`);
+    if (words < MIN_WORDS) problems.push(`详情只有 ${words} 字，至少 ${MIN_WORDS} 字；官网内容不够就不要收录，不要凑字`);
     if (/\*\*|^#|\]\(http/m.test(summary)) problems.push('详情里有 Markdown 标记，用户会看到原始符号');
   }
   for (const pattern of INTERNAL) {

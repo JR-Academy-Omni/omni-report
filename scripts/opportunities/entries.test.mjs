@@ -31,11 +31,24 @@ test('合格条目：八段都进详情', () => {
   assert.match(body.summary, /^这是什么\n/);
   assert.match(body.summary, /怎么参加\n1\. 注册账号\n2\. 提交作品/);
 });
+test('140 字以上就够；官网没写的几项可以省略，三项必填', () => {
+  const entry = good();
+  for (const key of ['about', 'dates', 'deliverables', 'limits', 'fit']) delete entry.detail[key];
+  entry.detail.eligibility = '字'.repeat(140);
+  assert.deepEqual(problemsOf(entry, now), []);
+  assert.match(requestBody(entry, '2026-12-26').summary, /^能拿到什么\n/);
+  for (const key of ['benefits', 'eligibility', 'steps']) {
+    const without = good();
+    delete without.detail[key];
+    has(without, new RegExp(`缺 detail\\.${key}`));
+  }
+  has({ ...good(), detail: { ...good().detail, limits: '' } }, /官网没写就省略/);
+});
 test('太短、缺段、已截止都不合格', () => {
   const short = good();
   for (const key of ['about', 'eligibility', 'deliverables', 'limits', 'fit']) short.detail[key] = '很短';
   has(short, /详情只有 \d+ 字/);
-  has({ ...good(), detail: undefined, summary: '一两句话' }, /缺 detail\.about/);
+  has({ ...good(), detail: undefined, summary: '一两句话' }, /缺 detail\.benefits/);
   has({ ...good(), deadline: '2026-12-24T00:00:00Z' }, /已经截止/);
   has({ ...good(), deadline: '2027-01-26' }, /带时区/);
 });

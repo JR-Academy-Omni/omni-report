@@ -47,8 +47,8 @@ Write `marketing-topics/$DATE.md` 骨架（_TBD_ 占位）。commit: `feat(marke
 3. 按 `_SOURCES.md` 逐面 WebSearch 当期状态，分 2-3 批 Edit + commit + push。**🇦🇺 澳洲本地生态最高优先**：孵化器/加速器开营动态（Antler / Startmate / Google AI First AU / Techstars / Skalata / Cicada / UNSW Founders / INCUBATE / MAP / UQ Ventures / Stone & Chalk / LaunchVic 系——谁开了新 cohort、申请截止哪天、要不要股权）写进「🇦🇺 本地生态雷达」段，**哪怕当期没有本地 hackathon 这段也必须有内容**；政府 grant（RDTI / CSIRO Kick-Start / AI Adopt / EMDG / 州级 voucher）round 变动也归这段。
 4. 硬规则：澳洲条目 🇦🇺 标记并置于各段最前；开营/截止日期必须当期核实出处（官网/官方公告链接），禁止凭记忆编造；无确切官网/报名 URL 的条目不收录。没查到的日期、金额，只在内部报告 `hackathon-radar/$DATE.md` 里记一笔，不进 json。
 5. **发给用户的条目（必做）**：Write `hackathon-radar/$DATE.json`。这份 json 会原样显示在 App 和学习中心，读者是普通用户，不是我们自己。
-   **先打开官网再写。** 每条都要读过官方页面（活动页、规则页、常见问题），搜索结果的摘要不算。官网打不开，或官网内容不够写满 400 字，就不收录，在 md 里记一笔即可。一期只有两三条合格也可以，宁少勿短。
-   顶层是数组，每条格式如下，`detail` 八项全部必填：
+   **先打开官网再写。** 每条都要读过官方页面（活动页、规则页、常见问题），搜索结果的摘要不算。官网打不开，或写不出「能拿到什么、谁能报、怎么参加」，就不收录，在 md 里记一笔即可。一期只有两三条合格也可以。
+   顶层是数组，每条格式如下。`detail` 里 `benefits`、`eligibility`、`steps` 必填；其他几项官网写了就要写，官网没有才省略：
    ```json
    [{
      "type": "hackathon|prize|accelerator|grant",
@@ -71,7 +71,7 @@ Write `marketing-topics/$DATE.md` 骨架（_TBD_ 占位）。commit: `feat(marke
    }]
    ```
    写法：
-   - 详情八项合计 **400 字以上**，只写官网上有的事实，不凑字、不编。官网没说的事不写；对读者有用的直接用正常的话说，例如「主办方还没公布奖金」「官网没有写截止日期」。
+   - 官网内容多就写多写全，每一档奖金、每条资格和限制都写到；**最低 140 字**，不到的不发。只写官网上有的事实，不编，不为凑字数写空话。官网没说的事不写；对读者有用的直接用正常的话说，例如「主办方还没公布奖金」「官网没有写截止日期」。
    - 官网没写澳洲能不能报，就照官网列出的国家范围写，不替主办方下结论。
    - json 里**禁止出现**：待确认、待核实、官网核实、须核、TBA、⚠️、Rolling、global（`region` 字段的值除外；活动英文原名里的 Global 可以保留），也不写给同事看的话。长期开放写「长期开放申请」，全球写「全球都能报」。查证备注只能写在内部报告 md 里。
    - 不用 Markdown 标记（`**`、`#`、链接语法），App 会原样显示。
